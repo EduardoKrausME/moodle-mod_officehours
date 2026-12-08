@@ -24,8 +24,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2026111801;
-$plugin->release = "1.2.0";
+$plugin->version = 2026120800;
+$plugin->release = "1.2.1";
 $plugin->requires = 2024100700;
 $plugin->component = "mod_officehours";
 $plugin->maturity = MATURITY_STABLE;
